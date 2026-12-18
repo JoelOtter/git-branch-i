@@ -28,3 +28,10 @@ Ctrl+N and Ctrl+P.
 * Checkout a branch with the return key.
 * Delete a branch with the delete or backspace key, and use y/n to confirm.
 * Exit with Escape or Ctrl+C.
+
+## See also
+
+- [k8s-context-i](https://github.com/joelotter/k8s-context-i) for Kubernetes
+  context switching
+- [terraform-workspace-i](https://github.com/joelotter/terraform-workspace-i)
+  for Terraform workspaces
