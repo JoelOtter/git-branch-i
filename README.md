@@ -8,6 +8,8 @@ you delete branches without needing to type their name or use (_shudder_) a GUI.
 It should capture and pipe git output correctly. The attempt is to make it feel
 like as much of a 'real' Git tool as possible.
 
+![](./docs/screenshot.png)
+
 ## Installation
 
 Install it using Go, like so:
